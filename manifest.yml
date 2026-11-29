@@ -5,17 +5,17 @@ metadata:
 spec:
   containers:
   - name: nginx
-    image: nginx
+    image: jvijay07/todo-app:2e2b92e606aea41109396b6d6860997280cbd8c6
     ports:
     - containerPort: 80
----
-apiVersion: v1
-kind: Pod
-metadata:
-  name: httpd
-spec:
-  containers:
-  - name: httpd
-    image: httpd
-    ports:
-    - containerPort: 80
+# ---
+# apiVersion: v1
+# kind: Pod
+# metadata:
+#   name: httpd
+# spec:
+#   containers:
+#   - name: httpd
+#     image: httpd
+#     ports:
+#     - containerPort: 80
