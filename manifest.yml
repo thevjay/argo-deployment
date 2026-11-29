@@ -5,7 +5,7 @@ metadata:
 spec:
   containers:
   - name: nginx
-    image: jvijay07/todo-app:2e2b92e606aea41109396b6d6860997280cbd8c6
+    image: jvijay01/todo-app:263adc8465e663afefe5590d01028f377a585655
     ports:
     - containerPort: 80
 # ---
@@ -16,6 +16,6 @@ spec:
 # spec:
 #   containers:
 #   - name: httpd
-#     image: httpd
+#     image: jvijay01/todo-app:263adc8465e663afefe5590d01028f377a585655
 #     ports:
 #     - containerPort: 80
